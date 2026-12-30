@@ -5,7 +5,7 @@
   const API_BASE =
     typeof configuredApiBase === "string" && configuredApiBase.trim()
       ? configuredApiBase.trim().replace(/\/+$/, "")
-      : "http://127.0.0.1:8000";
+      : "https://mental-health-prediction-using-machine-1vra.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
